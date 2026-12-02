@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.spec
+*.log
+settings.json
+ignore.json
+bad_hashes.txt
+quarantine/
+.DS_Store
+Thumbs.db
